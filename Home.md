@@ -6,4 +6,4 @@ Contained is a research project seeking to prove the viability of introducing ha
 
 # Overview
 
-Contained leverages the provided LPR transformations as a means of facilitating communications between some *basis*
+Contained leverages the provided LPR transformations as a means of facilitating communications between some *basis*. 
