@@ -1,9 +1,6 @@
-Contained is a research project seeking to prove the viability of introducing harmony into cloud-native systems via the Neo-Riemannian Theory. The protocol focuses introducing harmonics into application communications / networking as well as within the runtime for composability and orchestration purposes. 
+This is a research project exploring the computational implications of the neo-Riemannian theory. 
 
-# Goals
+# Design
 
-- Demonstrate the viability of the runtime
+The framework asserts that all triadic structures are valid computational surfaces, describing these machines as Wolfram (2, 3) Universal Turing Machines (UTM). Doing so opens the door for us to explore their transformative nature and how they behave when grouped together. These groups, or tonnetz, are non-repeating collections of persistent triadic surfaces which themselves can be glued together to create partitions.
 
-# Overview
-
-Contained leverages the provided LPR transformations as a means of facilitating communications between some *basis*. 
