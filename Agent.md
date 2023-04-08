@@ -1,0 +1,1 @@
+An agent describes the a topological unit-computer that works on a given scope. 
