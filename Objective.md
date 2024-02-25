@@ -1,6 +1,6 @@
 Contained is a research project focused on establishing a solid foundation for building a novel harmonic orchestration mechanism. The project was motivated out of a need to find an optimal means of managing workloads across various surfaces.
 
-While quantum applications are not the primary goal of the project, the resulting topological structure employed throughout may demonstrate properties ideal for quantum systems. The naturally recursive nature of the tonnetz along with 
+While quantum applications are not the primary goal of the project, the resulting topological structure employed throughout may demonstrate properties ideal for quantum systems. 
 
 
 # Concepts
@@ -20,7 +20,9 @@ A triad is a fundamental musical object describing a particular type of chord co
 
 ### Transformations (LPR)
 
-The Neo-Riemannian theory focuses its attention on three primary transformations: leading (l), parallel (p), and relative (r). These transformations are naturally invertible and may be chained together to generate unique musical landscapes. More so, extensive consideration has also been paid when
+The Neo-Riemannian theory focuses its attention on three primary transformations: leading (l), parallel (p), and relative (r). These transformations are naturally invertible and may be chained together to generate unique musical landscapes. Invertible transformations allow any triad to return to its original configuration by applying the same transformation twice.
+
+
 
 
 
@@ -29,6 +31,13 @@ Each triad is a fundamental block which represents the smallest possible computa
 
 # Design 
 
+## Engine
 
+## Nodes
 
-## Orchestrator
+Each traid is considered to be a complete, micro-environment that can be used to execute various workloads. Each 
+
+### Orchestrator
+
+# References
+
